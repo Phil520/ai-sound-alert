@@ -1,4 +1,4 @@
 .DS_Store
 build/
-dist/
-audition.html
+dist/*
+!dist/AI提示音-v1.0.0.zip
