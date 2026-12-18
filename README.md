@@ -1,6 +1,6 @@
 # AI 提示音
 
-<img src="docs/icon.png" width="120" alt="icon">
+<img src="https://raw.githubusercontent.com/Phil520/ai-sound-alert/main/docs/icon.png" width="120" alt="icon">
 
 macOS 菜单栏小工具：ChatGPT 与 WorkBuddy 跑完、或需要你确认时，播一个 1 秒音效。
 
