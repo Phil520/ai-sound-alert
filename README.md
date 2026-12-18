@@ -24,7 +24,7 @@ macOS 菜单栏小工具：**ChatGPT 或 WorkBuddy 跑完一轮、或停下来�
 
 ### 方式一：下载现成的 App（推荐）
 
-1. 打开 [Releases](https://github.com/Phil520/ai-sound-alert/releases/latest)，下载 `AI提示音-v1.0.0.zip`（也可以直接下载仓库里的 [`dist/AI提示音-v1.0.0.zip`](dist/AI提示音-v1.0.0.zip)）
+1. 打开 [Releases](https://github.com/Phil520/ai-sound-alert/releases/latest)，下载 `ai-sound-alert-v1.0.0.zip`（也可以直接下载仓库里的 [`dist/AI提示音-v1.0.0.zip`](dist/AI提示音-v1.0.0.zip)）
 2. 解压得到 `AI 提示音.app`，拖到「应用程序」文件夹
 3. 首次打开：右键点 App → 打开（应用是 ad-hoc 签名、未经 Apple 公证，直接双击会被 Gatekeeper 拦一次）；或终端执行：
    ```bash
